@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/orange_pixel_desk.gif" width="320" alt="Orange pixel art desk">
+<img src="assets/4649036E-318F-4AE2-8109-7675AEDDBFCB.gif" width="350">
 
 # ୨ৎ Maria Clara
 
