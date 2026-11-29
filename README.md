@@ -34,8 +34,6 @@
 
 ### ✨ Beyond the screen | Além das telas
 
-### 🌻 Beyond the screen | Além das telas
-
 🇧🇷 Fora da tecnologia, gosto de passar tempo com minha família e meus amigos, aproveitar dias de praia e colecionar bons momentos.
 
 🇺🇸 Beyond technology, I enjoy spending time with my family and friends, going to the beach and making good memories.
