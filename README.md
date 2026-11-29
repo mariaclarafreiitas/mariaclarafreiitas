@@ -25,10 +25,12 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-EF873B?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Programming%20Logic-3B302B?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+![Python](https://img.shields.io/badge/Python-EF873B?style=for-the-badge&logo=python&logoColor=white)
+
+![Programming Logic](https://img.shields.io/badge/Programming_Logic-3B302B?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
+
 
 ### ✨ Beyond the screen | Além das telas
 
@@ -36,7 +38,7 @@ I believe technology is about more than code. It's about curiosity, creativity, 
 
 Acredito que tecnologia vai além do código: envolve curiosidade, criatividade, colaboração e a vontade de fazer a diferença.
 
-### 🌻 Let's connect!
+### 🤝 Let's connect!
 
 <div align="center">
 
