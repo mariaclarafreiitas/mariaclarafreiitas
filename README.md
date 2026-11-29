@@ -15,7 +15,7 @@
 
 ---
 
-### 🍊 About me | Sobre mim
+### 💁🏻‍♀️ About me | Sobre mim
 
 🇧🇷 Sou estudante de Ciência da Computação na CESAR School. Tenho interesse por tecnologia, inovação e criatividade. Sou curiosa, detalhista e gosto de aprender, trabalhar em equipe e transformar ideias em soluções.
 
@@ -40,7 +40,7 @@ Acredito que tecnologia vai além do código: envolve curiosidade, criatividade,
 
 <div align="center">
 
-<a href="COLE_SEU_LINKEDIN_AQUI">
+<a href="https://www.linkedin.com/in/maria-clara-freitas-10340542b">
 <img src="https://img.shields.io/badge/LinkedIn-EF873B?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
@@ -50,7 +50,7 @@ Acredito que tecnologia vai além do código: envolve curiosidade, criatividade,
 
 **୨୧ Always learning, always growing.**
 
-☁️ 🍊 ✨
+☁️ 👩🏻‍💻 ✨
 
 </div>
 
